@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mattel Swedish Toy Market Analysis</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font and basic styling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+        .section-header {
+            border-left: 4px solid #cc0033; /* Mattel-inspired red */
+            padding-left: 1rem;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'mattel-red': '#cc0033',
+                        'mattel-pink': '#f04e84',
+                        'mattel-gray': '#333333',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-xl p-6 sm:p-10">
+
+        <!-- Header -->
+        <header class="mb-8">
+            <h1 class="text-4xl font-bold text-mattel-red mb-2">Swedish Toy Market Analysis</h1>
+            <p class="text-xl text-mattel-gray">Strategic Market Overview for Mattel (1,304 Products, 186 Retailers)</p>
+            <div class="h-1 w-full bg-mattel-pink mt-4 rounded-full"></div>
+        </header>
+
+        <!-- Market Overview & Price Analysis -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold text-mattel-gray section-header mb-4">Market Overview & Price Analysis (SEK)</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed">
+                <p>The Mattel brand has a significant market presence in Sweden, appearing across <strong>186 different retailers</strong>. With 6,510 total product listings and an <strong>82% stock availability rate</strong> (5,348 in-stock listings), the market shows healthy demand and supply dynamics.</p>
+
+                <h3 class="text-xl font-medium text-mattel-gray mt-4">Key Price Metrics:</h3>
+                <ul class="list-disc list-inside ml-4 space-y-1">
+                    <li><strong>Median Market Price:</strong> 280.96 SEK (Average: 359.46 SEK)</li>
+                    <li><strong>Price Range:</strong> Spans from 24 SEK to 5,289 SEK</li>
+                    <li>The difference between median and average suggests that premium products drive higher overall values.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Key Market Challenges -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold text-mattel-gray section-header mb-4">Key Market Challenges</h2>
+            <div class="space-y-6">
+
+                <!-- 1. Extreme Price Fragmentation -->
+                <div>
+                    <h3 class="text-xl font-medium text-mattel-gray mb-2">1. Extreme Price Fragmentation</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-gray-700">
+                        <li>The market shows concerning price volatility with some products having <strong class="text-mattel-red">over 800% price spreads</strong> between retailers.</li>
+                        <li>Example: "Barbie Extra Minis Small Doll" ranges from 93.78 SEK to 864 SEK.</li>
+                        <li>Example: "UNO Card Game" varies by 681% across 73 retailers (63.82 SEK to 499 SEK).</li>
+                        <li><strong class="font-bold">Result:</strong> Lack of price discipline and potential consumer confusion.</li>
+                    </ul>
+                </div>
+
+                <!-- 2. Inventory Management Issues -->
+                <div>
+                    <h3 class="text-xl font-medium text-mattel-gray mb-2">2. Inventory Management Issues</h3>
+                    <p class="mb-2 text-gray-700">Several major retailers show poor stock availability, creating opportunity gaps:</p>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-gray-700">
+                        <li><strong>Proshop.se:</strong> Only 35.4% stock availability</li>
+                        <li><strong>Gameshop.se:</strong> 58.2% availability (despite 359 listings)</li>
+                        <li><strong>Eurotoys.se:</strong> 71% availability</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Most Price-Competitive Retailers Table (Derived from chart) -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold text-mattel-gray section-header mb-4">Most Price-Competitive Retailers</h2>
+            <div class="overflow-x-auto rounded-lg shadow-md">
+                <table class="min-w-full bg-white text-sm">
+                    <thead>
+                        <tr class="bg-mattel-red text-white">
+                            <th class="py-3 px-6 text-left font-bold uppercase tracking-wider rounded-tl-lg">Retailer</th>
+                            <th class="py-3 px-6 text-left font-bold uppercase tracking-wider rounded-tr-lg">% of Times Cheapest</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-100 hover:bg-red-50">
+                            <td class="py-3 px-6 text-gray-800 font-semibold">eBay.com</td>
+                            <td class="py-3 px-6 text-gray-800">73.4% (Dominant)</td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-red-50 bg-red-50">
+                            <td class="py-3 px-6 text-gray-800">Amazon.se</td>
+                            <td class="py-3 px-6 text-gray-800">50.6% (Balanced Approach with 100% stock)</td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-red-50">
+                            <td class="py-3 px-6 text-gray-800">Tradeinn.com</td>
+                            <td class="py-3 px-6 text-gray-800">44.0%</td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-red-50 bg-red-50">
+                            <td class="py-3 px-6 text-gray-800">eBay.co.uk</td>
+                            <td class="py-3 px-6 text-gray-800">42.0% (Approximate)</td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-red-50">
+                            <td class="py-3 px-6 text-gray-800">computersalg.se</td>
+                            <td class="py-3 px-6 text-gray-800">30.0% (Approximate)</td>
+                        </tr>
+                        <tr class="hover:bg-red-50 bg-red-50">
+                            <td class="py-3 px-6 text-gray-800">NerdButiken.se</td>
+                            <td class="py-3 px-6 text-gray-800">25.0% (Approximate)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-xs text-gray-500 mt-2 italic">Note: Traditional Swedish retailers lag significantly in price competitiveness.</p>
+        </section>
+
+
+        <!-- Market Opportunities -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold text-mattel-gray section-header mb-4">Market Opportunities</h2>
+            <div class="space-y-6">
+
+                <!-- 1. Premium Market Positioning Gap -->
+                <div>
+                    <h3 class="text-xl font-medium text-mattel-gray mb-2">1. Premium Market Positioning Gap</h3>
+                    <p class="mb-2 text-gray-700">Many established Swedish retailers avoid aggressive pricing, creating avenues for:</p>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-gray-700">
+                        <li>Value positioning without a "race-to-the-bottom" pricing strategy.</li>
+                        <li>Service differentiation (e.g., faster delivery, superior customer service).</li>
+                        <li>Bundle opportunities in the fragmented market.</li>
+                    </ul>
+                </div>
+
+                <!-- 2. Market Consolidation Potential -->
+                <div>
+                    <h3 class="text-xl font-medium text-mattel-gray mb-2">2. Market Consolidation Potential</h3>
+                    <p class="text-gray-700">With 24.4% of products having cheapest market pricing and an average market position of 3.35, there's room for a retailer to:</p>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-gray-700">
+                        <li>Capture more price-sensitive segments.</li>
+                        <li>Improve market positioning through strategic pricing.</li>
+                        <li>Leverage the **86.5% overall stock availability** as a competitive advantage.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategic Recommendations -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold text-mattel-gray section-header mb-4">Strategic Recommendations</h2>
+            <div class="space-y-6">
+
+                <!-- For Market Entry/Expansion -->
+                <div>
+                    <h3 class="text-xl font-medium text-mattel-gray mb-2">For Market Entry/Expansion</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-gray-700">
+                        <li>Target the **300-499 SEK segment** (the largest product category with 633 unique products).</li>
+                        <li>Focus heavily on **stock reliability**, as many competitors struggle with availability.</li>
+                        <li>Leverage **price transparency** to help consumers navigate the fragmented pricing.</li>
+                    </ul>
+                </div>
+
+                <!-- For Competitive Positioning -->
+                <div>
+                    <h3 class="text-xl font-medium text-mattel-gray mb-2">For Competitive Positioning</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-gray-700">
+                        <li>Monitor eBay's aggressive pricing but <strong class="font-bold">do not compete directly on price alone</strong>.</li>
+                        <li>Partner with or learn from **Amazon.se's balanced approach** (competitive pricing + perfect availability).</li>
+                        <li>Exploit traditional retailers' pricing gaps while maintaining premium positioning.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Summary -->
+        <footer class="mt-8 pt-4 border-t border-gray-200">
+            <p class="text-gray-600 italic text-center">
+                The Swedish Mattel market is a classic fragmented retail environment with significant opportunities for well-positioned players who can balance competitive pricing with reliable inventory management and a superior customer experience.
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
